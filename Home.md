@@ -1,1 +1,1 @@
-Welcome to the PizzaOvenPLUS wiki!
+# Welcome to the wiki of PizzaOven+
