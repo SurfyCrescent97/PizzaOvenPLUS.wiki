@@ -4,6 +4,7 @@ Do stuff with files at launch that the launcher doesn’t handle.
 # All Current Parameters
 Example file with all parameters.  
 ALWAYS USE / when referring to separate a path
+ANY INVALID SYNTAXS WILL DEEM THAT SECTION OR THE WHOLE FILE INVALID
 
 ```
 [hi/randomfile.png]
