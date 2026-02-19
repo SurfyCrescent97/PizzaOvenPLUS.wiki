@@ -1,13 +1,17 @@
 # What does file can do
-Do stuff with files at launch that aren't done by the launcher 
+Do stuff with files at launch that the launcher doesn’t handle.
 
 # All Current Parameters
-Example File with all parameters 
+Example file with all parameters.  
+ALWAYS USE / when referring to separate a path
 
 ```
 [hi/randomfile.png]
 path=lang/customfolder
 ```
+
 # Parameter Explaination
+
 ## path
-Starts at your Pizza Tower Folder and allows you to do custom paths to drag your files
+Starts at your Pizza Tower folder and lets you put files in custom locations.  
+Use / to separate folders.
