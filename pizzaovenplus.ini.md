@@ -5,8 +5,8 @@ Do stuff with files at launch that aren't done by the launcher
 Example File with all parameters 
 
 ```
-[hi\randomfile.png]
-path=lang\customfolder
+[hi/randomfile.png]
+path=lang/customfolder
 ```
 # Parameter Explaination
 ## path
