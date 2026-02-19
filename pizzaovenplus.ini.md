@@ -10,4 +10,4 @@ path=lang\customfolder
 ```
 # Parameter Explaination
 ## path
-basically starts at your pizza tower folder and allows you to drag your stuff where needed
+Starts at your Pizza Tower Folder and allows you to do custom paths to drag your files
